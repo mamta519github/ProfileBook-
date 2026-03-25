@@ -1,0 +1,158 @@
+.login-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.login-left {
+  flex: 1;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.brand-section {
+  color: white;
+  max-width: 400px;
+
+  .brand-logo {
+    font-size: 60px;
+    margin-bottom: 16px;
+  }
+
+  h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  p {
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 40px;
+  }
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  .feature-item {
+    background: rgba(255,255,255,0.15);
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-size: 15px;
+    backdrop-filter: blur(10px);
+  }
+}
+
+.login-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: #f0f2f5;
+}
+
+.login-card {
+  background: white;
+  border-radius: 20px;
+  padding: 48px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+
+  h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a2e;
+  }
+
+  .subtitle {
+    color: #64748b;
+    font-size: 15px;
+    margin-top: 6px;
+  }
+}
+
+.form-group {
+  label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 8px;
+    display: block;
+  }
+}
+
+.input-wrapper {
+  position: relative;
+
+  .input-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    z-index: 1;
+  }
+
+  .form-control {
+    padding-left: 40px !important;
+    height: 48px;
+    font-size: 15px !important;
+  }
+}
+
+.login-btn {
+  height: 50px;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.3px;
+}
+
+.divider {
+  text-align: center;
+  margin: 24px 0;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #e2e8f0;
+  }
+
+  span {
+    background: white;
+    padding: 0 12px;
+    color: #94a3b8;
+    font-size: 13px;
+    position: relative;
+  }
+}
+
+.register-text {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.register-link {
+  color: #667eea;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}

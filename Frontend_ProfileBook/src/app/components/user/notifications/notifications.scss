@@ -1,0 +1,134 @@
+.notif-wrapper {
+  background: #f0f2f5;
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+.notif-container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.notif-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+
+  h4 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+  }
+
+  p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+  }
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+
+  .empty-icon { font-size: 56px; margin-bottom: 16px; }
+  h5 { font-size: 18px; font-weight: 600; color: #1a1a2e; margin-bottom: 8px; }
+  p { color: #64748b; font-size: 14px; }
+}
+
+.notif-item {
+  background: white;
+  border-radius: 14px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  }
+}
+
+.notif-unread {
+  border-left-color: #667eea;
+  background: #f8f9ff;
+}
+
+.notif-icon-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.notif-icon {
+  font-size: 28px;
+  display: block;
+}
+
+.notif-dot {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 10px;
+  height: 10px;
+  background: #667eea;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.notif-content {
+  flex: 1;
+
+  .notif-message {
+    font-size: 14px;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+    line-height: 1.5;
+  }
+
+  .notif-time {
+    font-size: 12px;
+    color: #94a3b8;
+  }
+}
+
+.notif-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.notif-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.notif-read {
+  background: #dcfce7;
+  color: #16a34a;
+
+  &:hover { background: #16a34a; color: white; }
+}
+
+.notif-delete {
+  background: #fee2e2;
+  color: #dc2626;
+
+  &:hover { background: #dc2626; color: white; }
+}

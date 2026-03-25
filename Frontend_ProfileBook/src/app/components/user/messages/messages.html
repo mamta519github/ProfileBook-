@@ -1,0 +1,92 @@
+<app-navbar />
+
+<div class="messages-wrapper">
+  <div class="messages-container">
+
+    <!-- Sidebar -->
+    <div class="messages-sidebar">
+      <div class="sidebar-header">
+        <h5>💬 Messages</h5>
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="🔍 Search users..."
+          [(ngModel)]="searchQuery" (input)="searchUsers()" />
+      </div>
+
+      <div *ngIf="searchResults.length > 0" class="search-results">
+        <div *ngFor="let user of searchResults" class="search-result-item"
+          (click)="startChat(user)">
+          <img [src]="'https://ui-avatars.com/api/?name=' + user.username + '&background=667eea&color=fff&size=36'"
+            class="conv-avatar" />
+          <span>{{ user.username }}</span>
+        </div>
+      </div>
+
+      <div class="conversations">
+        <div *ngIf="conversations.length === 0" class="no-convs">
+          <p>No conversations yet</p>
+          <span>Search for a user to start chatting</span>
+        </div>
+        <div *ngFor="let conv of conversations" class="conv-item"
+          [class.conv-active]="selectedUser?.userId === conv.userId"
+          (click)="selectUser(conv)">
+          <img [src]="'https://ui-avatars.com/api/?name=' + conv.username + '&background=667eea&color=fff&size=44'"
+            class="conv-avatar-lg" />
+          <div class="conv-info">
+            <span class="conv-name">{{ conv.username }}</span>
+            <span class="conv-last">{{ conv.lastMessage }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chat Area -->
+    <div class="chat-area">
+      <div *ngIf="!selectedUser" class="chat-empty">
+        <div class="chat-empty-icon">💬</div>
+        <h5>Select a conversation</h5>
+        <p>Choose from your existing conversations or search for someone new</p>
+      </div>
+
+      <div *ngIf="selectedUser" class="chat-content">
+        <div class="chat-header">
+          <img [src]="'https://ui-avatars.com/api/?name=' + selectedUser.username + '&background=667eea&color=fff&size=40'"
+            class="chat-header-avatar" />
+          <div>
+            <h6>{{ selectedUser.username }}</h6>
+            <span>Active now</span>
+          </div>
+        </div>
+
+        <div class="chat-messages">
+          <div *ngFor="let msg of messages" class="message-wrapper"
+            [class.message-mine]="msg.senderId === currentUserId">
+            <div class="message-bubble"
+              [class.bubble-mine]="msg.senderId === currentUserId"
+              [class.bubble-theirs]="msg.senderId !== currentUserId">
+              <p>{{ msg.messageContent }}</p>
+              <span class="message-time">{{ msg.timeStamp | date:'shortTime' }}</span>
+            </div>
+            <button *ngIf="msg.senderId === currentUserId"
+              class="delete-msg-btn"
+              (click)="deleteMessage(msg.messageId)">✕</button>
+          </div>
+
+          <div *ngIf="messages.length === 0" class="no-messages">
+            <p>No messages yet. Say hello! 👋</p>
+          </div>
+        </div>
+
+        <div class="chat-input">
+          <input type="text" placeholder="Type a message..."
+            [(ngModel)]="newMessage" (keyup.enter)="sendMessage()" />
+          <button class="btn btn-primary send-btn" (click)="sendMessage()">
+            ➤
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>

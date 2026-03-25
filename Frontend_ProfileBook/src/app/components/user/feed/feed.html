@@ -1,0 +1,93 @@
+<app-navbar />
+
+<div class="feed-wrapper">
+  <div class="feed-container">
+
+    <!-- Create Post Banner -->
+    <div class="create-post-banner">
+      <div class="d-flex align-items-center gap-3">
+        <div class="avatar-circle">✍️</div>
+        <a routerLink="/create-post" class="create-post-input">
+          What's on your mind? Share something...
+        </a>
+      </div>
+      <a routerLink="/create-post" class="btn btn-primary btn-sm px-4">Post</a>
+    </div>
+
+    <!-- Empty State -->
+    <div *ngIf="posts.length === 0" class="empty-state">
+      <div class="empty-icon">📭</div>
+      <h5>No posts yet</h5>
+      <p>Be the first to share something with the community!</p>
+      <a routerLink="/create-post" class="btn btn-primary px-4">Create First Post</a>
+    </div>
+
+    <!-- Posts -->
+    <div *ngFor="let post of posts" class="post-card">
+      <!-- Post Header -->
+      <div class="post-header">
+        <img [src]="getImageUrl(post.authorImage) || 'https://ui-avatars.com/api/?name=' + post.author + '&background=667eea&color=fff&size=40'"
+          class="post-avatar" />
+        <div class="post-author-info">
+          <a [routerLink]="['/profile', post.userId]" class="post-author-name">
+            {{ post.author }}
+          </a>
+          <span class="post-time">Approved ✓</span>
+        </div>
+      </div>
+
+      <!-- Post Content -->
+      <div class="post-content">
+        <p>{{ post.content }}</p>
+      </div>
+
+      <!-- Post Image -->
+      <img *ngIf="post.postImage" [src]="getImageUrl(post.postImage)"
+        class="post-image" />
+
+      <!-- Post Stats -->
+      <div class="post-stats">
+        <span>👍 {{ post.likeCount }} likes</span>
+        <span>💬 {{ post.commentCount }} comments</span>
+      </div>
+
+      <!-- Post Actions -->
+      <div class="post-actions">
+        <button class="action-btn" (click)="likePost(post.postId)">
+          👍 Like
+        </button>
+        <button class="action-btn" (click)="toggleComments(post.postId)">
+          💬 Comment
+        </button>
+        <a [routerLink]="['/profile', post.userId]" class="action-btn">
+          👤 Profile
+        </a>
+      </div>
+
+      <!-- Comments -->
+      <div *ngIf="showComments[post.postId]" class="comments-section">
+        <div *ngFor="let comment of post.comments" class="comment-item">
+          <img [src]="'https://ui-avatars.com/api/?name=' + comment.author + '&background=11998e&color=fff&size=32'"
+            class="comment-avatar" />
+          <div class="comment-bubble">
+            <span class="comment-author">{{ comment.author }}</span>
+            <p class="comment-text">{{ comment.commentText }}</p>
+          </div>
+          <button *ngIf="comment.userId === currentUserId"
+            class="comment-delete" (click)="deleteComment(comment.commentId)">✕</button>
+        </div>
+
+        <!-- Add Comment -->
+        <div class="add-comment">
+          <img [src]="'https://ui-avatars.com/api/?name=Me&background=667eea&color=fff&size=32'"
+            class="comment-avatar" />
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Write a comment..."
+              [(ngModel)]="commentText[post.postId]" (keyup.enter)="submitComment(post.postId)" />
+            <button class="btn btn-primary" (click)="submitComment(post.postId)">Post</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

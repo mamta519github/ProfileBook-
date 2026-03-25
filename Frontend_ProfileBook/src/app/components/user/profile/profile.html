@@ -1,0 +1,79 @@
+<app-navbar />
+
+<div class="profile-wrapper">
+  <div class="profile-container">
+
+    <div *ngIf="errorMessage" class="alert alert-danger">⚠️ {{ errorMessage }}</div>
+    <div *ngIf="successMessage" class="alert alert-success">✅ {{ successMessage }}</div>
+
+    <!-- Profile Card -->
+    <div *ngIf="user" class="profile-hero">
+      <div class="profile-cover"></div>
+      <div class="profile-body">
+        <div class="profile-avatar-wrapper">
+          <img [src]="getImageUrl(user.profileImage) || 'https://ui-avatars.com/api/?name=' + user.username + '&background=667eea&color=fff&size=100'"
+            class="profile-avatar" />
+          <label *ngIf="isOwnProfile" class="avatar-edit-btn" title="Change photo">
+            📷
+            <input type="file" accept="image/*" (change)="onFileSelected($event)" style="display:none" />
+          </label>
+        </div>
+
+        <div class="profile-info">
+          <h3>{{ user.username }}</h3>
+          <p class="profile-email">{{ user.email }}</p>
+          <div class="profile-badges">
+            <span class="badge-role">{{ user.role }}</span>
+            <span *ngIf="user.isBanned" class="badge-banned">🚫 Banned</span>
+          </div>
+        </div>
+
+        <div class="profile-actions">
+          <button *ngIf="isOwnProfile && selectedFile"
+            class="btn btn-primary btn-sm"
+            (click)="uploadProfilePicture()">
+            💾 Save Photo
+          </button>
+          <button *ngIf="!isOwnProfile"
+            class="btn btn-outline-danger btn-sm"
+            (click)="showReportForm = !showReportForm">
+            🚨 Report User
+          </button>
+        </div>
+      </div>
+
+      <!-- Report Form -->
+      <div *ngIf="showReportForm" class="report-form">
+        <h6 class="fw-bold mb-2">Report this user</h6>
+        <textarea class="form-control mb-2" rows="2"
+          [(ngModel)]="reportReason"
+          placeholder="Describe the reason for reporting...">
+        </textarea>
+        <button class="btn btn-danger btn-sm" (click)="submitReport()">Submit Report</button>
+      </div>
+    </div>
+
+    <!-- Posts Section -->
+    <div class="posts-section">
+      <h5 class="section-title">📝 Posts</h5>
+
+      <div *ngIf="posts.length === 0" class="empty-posts">
+        <p>No posts yet.</p>
+      </div>
+
+      <div *ngFor="let post of posts" class="post-item">
+        <div class="post-item-content">{{ post.content }}</div>
+        <span class="post-status"
+          [ngClass]="{
+            'status-approved': post.status === 'Approved',
+            'status-pending': post.status === 'Pending',
+            'status-rejected': post.status === 'Rejected'
+          }">
+          {{ post.status === 'Approved' ? '✅' : post.status === 'Pending' ? '⏳' : '❌' }}
+          {{ post.status }}
+        </span>
+      </div>
+    </div>
+
+  </div>
+</div>

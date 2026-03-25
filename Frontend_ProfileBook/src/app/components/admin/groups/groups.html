@@ -1,0 +1,67 @@
+<app-navbar />
+
+<div class="container mt-4">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h4 class="fw-bold mb-0">Manage Groups</h4>
+    <button class="btn btn-primary" (click)="showCreateForm = !showCreateForm">
+      + Create Group
+    </button>
+  </div>
+
+  <div *ngIf="successMessage" class="alert alert-success">{{ successMessage }}</div>
+  <div *ngIf="errorMessage" class="alert alert-danger">{{ errorMessage }}</div>
+
+  <div *ngIf="showCreateForm" class="card shadow-sm mb-4 p-3">
+    <h6 class="fw-bold mb-3">New Group</h6>
+    <div class="input-group">
+      <input type="text" class="form-control" placeholder="Group name" [(ngModel)]="newGroupName" />
+      <button class="btn btn-success" (click)="createGroup()">Create</button>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-5">
+      <div *ngIf="groups.length === 0" class="text-muted">No groups yet.</div>
+      <div *ngFor="let group of groups" class="card mb-2 shadow-sm"
+        [class.border-primary]="selectedGroup?.groupId === group.groupId"
+        style="cursor:pointer;" (click)="selectGroup(group)">
+        <div class="card-body d-flex justify-content-between align-items-center">
+          <div>
+            <h6 class="mb-0 fw-bold">{{ group.groupName }}</h6>
+            <small class="text-muted">{{ group.memberCount }} members</small>
+          </div>
+          <button class="btn btn-sm btn-outline-danger"
+            (click)="deleteGroup(group.groupId); $event.stopPropagation()">Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-7">
+      <div *ngIf="!selectedGroup" class="text-muted text-center py-4">
+        Select a group to manage members
+      </div>
+      <div *ngIf="selectedGroup">
+        <h5 class="fw-bold mb-3">{{ selectedGroup.groupName }} — Members</h5>
+        <div class="input-group mb-3">
+          <select class="form-select" [(ngModel)]="selectedUserId">
+            <option value="0">Select user to add...</option>
+            <option *ngFor="let user of users" [value]="user.userId">
+              {{ user.username }} ({{ user.email }})
+            </option>
+          </select>
+          <button class="btn btn-primary" (click)="addUser()">Add</button>
+        </div>
+        <div *ngFor="let member of selectedGroup.members"
+          class="d-flex justify-content-between align-items-center p-2 border rounded mb-2">
+          <div class="d-flex align-items-center gap-2">
+            <img [src]="'https://ui-avatars.com/api/?name=' + member.username"
+              class="rounded-circle" width="36" height="36" />
+            <span>{{ member.username }}</span>
+          </div>
+          <button class="btn btn-sm btn-outline-danger" (click)="removeUser(member.userId)">Remove</button>
+        </div>
+        <div *ngIf="selectedGroup.members.length === 0" class="text-muted">No members yet.</div>
+      </div>
+    </div>
+  </div>
+</div>

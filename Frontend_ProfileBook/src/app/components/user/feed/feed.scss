@@ -1,0 +1,253 @@
+.feed-wrapper {
+  background: #f0f2f5;
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+.feed-container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.create-post-banner {
+  background: white;
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.avatar-circle {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.create-post-input {
+  flex: 1;
+  margin: 0 12px;
+  padding: 10px 16px;
+  background: #f0f2f5;
+  border-radius: 20px;
+  color: #94a3b8;
+  font-size: 14px;
+  text-decoration: none;
+  display: block;
+  cursor: pointer;
+
+  &:hover {
+    background: #e2e8f0;
+    color: #64748b;
+  }
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+
+  .empty-icon {
+    font-size: 60px;
+    margin-bottom: 16px;
+  }
+
+  h5 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 8px;
+  }
+
+  p {
+    color: #64748b;
+    margin-bottom: 20px;
+  }
+}
+
+.post-card {
+  background: white;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px 12px;
+}
+
+.post-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #f0f2f5;
+}
+
+.post-author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.post-author-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #1a1a2e;
+  text-decoration: none;
+
+  &:hover { color: #667eea; }
+}
+
+.post-time {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.post-content {
+  padding: 0 20px 12px;
+
+  p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #374151;
+    margin: 0;
+  }
+}
+
+.post-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.post-stats {
+  display: flex;
+  gap: 16px;
+  padding: 10px 20px;
+  font-size: 13px;
+  color: #64748b;
+  border-top: 1px solid #f1f5f9;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.post-actions {
+  display: flex;
+  padding: 4px 12px;
+}
+
+.action-btn {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s;
+
+  &:hover {
+    background: #f0f2f5;
+    color: #667eea;
+  }
+}
+
+.comments-section {
+  padding: 12px 20px;
+  background: #f8fafc;
+  border-top: 1px solid #f1f5f9;
+}
+
+.comment-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.comment-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.comment-bubble {
+  background: white;
+  border-radius: 12px;
+  padding: 8px 14px;
+  flex: 1;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.comment-author {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a2e;
+  display: block;
+}
+
+.comment-text {
+  font-size: 13px;
+  color: #374151;
+  margin: 2px 0 0;
+}
+
+.comment-delete {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 4px;
+
+  &:hover { color: #f5576c; }
+}
+
+.add-comment {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+
+  .input-group {
+    flex: 1;
+  }
+
+  .form-control {
+    border-radius: 20px !important;
+    font-size: 13px !important;
+  }
+
+  .btn {
+    border-radius: 0 20px 20px 0 !important;
+    font-size: 13px !important;
+  }
+}

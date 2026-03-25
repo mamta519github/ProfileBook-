@@ -1,0 +1,41 @@
+<app-navbar />
+
+<div class="search-wrapper">
+  <div class="search-container">
+
+    <div class="search-hero">
+      <h4>🔍 Search Users</h4>
+      <p>Find and connect with other users on ProfileBook</p>
+
+      <div class="search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" class="search-input" placeholder="Search by username or email..."
+          [(ngModel)]="query" (keyup.enter)="onSearch()" />
+        <button class="btn btn-primary search-btn" (click)="onSearch()">Search</button>
+      </div>
+    </div>
+
+    <div *ngIf="searched && results.length === 0" class="empty-state">
+      <div class="empty-icon">👤</div>
+      <h5>No users found</h5>
+      <p>Try searching with a different username or email</p>
+    </div>
+
+    <div class="results-grid" *ngIf="results.length > 0">
+      <div *ngFor="let user of results" class="user-card">
+        <div class="user-avatar-wrapper">
+          <img [src]="'https://ui-avatars.com/api/?name=' + user.username + '&background=667eea&color=fff&size=80'"
+            class="user-avatar" />
+        </div>
+        <div class="user-info">
+          <h6>{{ user.username }}</h6>
+          <p>{{ user.email }}</p>
+        </div>
+        <a [routerLink]="['/profile', user.userId]" class="btn btn-primary btn-sm view-btn">
+          View Profile
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>

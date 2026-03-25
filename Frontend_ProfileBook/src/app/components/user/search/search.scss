@@ -1,0 +1,125 @@
+.search-wrapper {
+  background: #f0f2f5;
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+.search-container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.search-hero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  padding: 36px 32px;
+  margin-bottom: 24px;
+  color: white;
+
+  h4 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  p {
+    opacity: 0.85;
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 12px;
+  padding: 4px 4px 4px 16px;
+  gap: 8px;
+
+  .search-icon {
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    color: #1a1a2e;
+    background: transparent;
+    padding: 8px 0;
+
+    &::placeholder { color: #94a3b8; }
+  }
+
+  .search-btn {
+    border-radius: 10px !important;
+    padding: 8px 20px !important;
+    font-size: 14px !important;
+  }
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+
+  .empty-icon { font-size: 56px; margin-bottom: 16px; }
+  h5 { font-size: 18px; font-weight: 600; color: #1a1a2e; margin-bottom: 8px; }
+  p { color: #64748b; font-size: 14px; }
+}
+
+.results-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.user-card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: all 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    transform: translateY(-1px);
+  }
+}
+
+.user-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-info {
+  flex: 1;
+
+  h6 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 2px;
+  }
+
+  p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+  }
+}
+
+.view-btn {
+  font-size: 13px !important;
+  padding: 6px 16px !important;
+}

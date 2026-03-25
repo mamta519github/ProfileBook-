@@ -1,0 +1,44 @@
+<div class="min-vh-100 d-flex align-items-center justify-content-center bg-light">
+  <div class="card shadow p-4" style="width: 100%; max-width: 420px;">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold text-primary">ProfileBook</h2>
+      <p class="text-muted">Sign in to your account</p>
+    </div>
+
+    <div *ngIf="errorMessage" class="alert alert-danger">{{ errorMessage }}</div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input
+        type="email"
+        class="form-control"
+        [(ngModel)]="email"
+        placeholder="Enter your email"
+      />
+    </div>
+
+    <div class="mb-4">
+      <label class="form-label">Password</label>
+      <input
+        type="password"
+        class="form-control"
+        [(ngModel)]="password"
+        placeholder="Enter your password"
+      />
+    </div>
+
+    <button
+      class="btn btn-primary w-100"
+      (click)="onLogin()"
+      [disabled]="loading"
+    >
+      {{ loading ? 'Signing in...' : 'Sign In' }}
+    </button>
+
+    <div class="text-center mt-3">
+      <small>Don't have an account?
+        <a routerLink="/register" class="text-primary">Register</a>
+      </small>
+    </div>
+  </div>
+</div>

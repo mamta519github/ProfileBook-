@@ -1,0 +1,33 @@
+<app-navbar />
+
+<div class="container mt-4">
+  <h4 class="fw-bold mb-4">Pending Posts</h4>
+
+  <div *ngIf="successMessage" class="alert alert-success">{{ successMessage }}</div>
+  <div *ngIf="errorMessage" class="alert alert-danger">{{ errorMessage }}</div>
+
+  <div *ngIf="loading; else content" class="text-center py-4">
+    <div class="spinner-border text-primary"></div>
+  </div>
+
+  <ng-template #content>
+    <div *ngIf="posts.length === 0" class="text-center text-muted py-4">
+      <p>No pending posts at the moment.</p>
+    </div>
+    <div *ngFor="let post of posts" class="card mb-3 shadow-sm">
+      <div class="card-header bg-white d-flex justify-content-between align-items-center">
+        <span class="fw-bold">{{ post.author }}</span>
+        <span class="badge bg-warning text-dark">Pending</span>
+      </div>
+      <img *ngIf="post.postImage" [src]="getImageUrl(post.postImage)"
+        class="card-img-top" style="max-height: 300px; object-fit: cover;" />
+      <div class="card-body">
+        <p class="card-text">{{ post.content }}</p>
+        <div class="d-flex gap-2">
+          <button class="btn btn-success" (click)="approvePost(post.postId)">✅ Approve</button>
+          <button class="btn btn-danger" (click)="rejectPost(post.postId)">❌ Reject</button>
+        </div>
+      </div>
+    </div>
+  </ng-template>
+</div>

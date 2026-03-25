@@ -1,0 +1,47 @@
+<app-navbar />
+
+<div class="container mt-4">
+  <h4 class="fw-bold mb-4">All Posts</h4>
+
+  <div *ngIf="successMessage" class="alert alert-success">{{ successMessage }}</div>
+
+  <div *ngIf="posts.length === 0" class="text-center text-muted py-4">No posts found.</div>
+
+  <div class="table-responsive" *ngIf="posts.length > 0">
+    <table class="table table-hover align-middle">
+      <thead class="table-light">
+        <tr>
+          <th>#</th>
+          <th>Author</th>
+          <th>Content</th>
+          <th>Image</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let post of posts">
+          <td>{{ post.postId }}</td>
+          <td>{{ post.author }}</td>
+          <td>{{ post.content | slice:0:60 }}{{ post.content?.length > 60 ? '...' : '' }}</td>
+          <td>
+            <img *ngIf="post.postImage" [src]="getImageUrl(post.postImage)"
+              width="50" height="50" style="object-fit:cover;" class="rounded" />
+            <span *ngIf="!post.postImage" class="text-muted small">No image</span>
+          </td>
+          <td>
+            <span class="badge"
+              [ngClass]="{
+                'bg-success': post.status === 'Approved',
+                'bg-warning text-dark': post.status === 'Pending',
+                'bg-danger': post.status === 'Rejected'
+              }">{{ post.status }}</span>
+          </td>
+          <td>
+            <button class="btn btn-sm btn-danger" (click)="deletePost(post.postId)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

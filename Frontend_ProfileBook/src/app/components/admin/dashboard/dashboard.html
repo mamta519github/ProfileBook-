@@ -1,0 +1,90 @@
+<app-navbar />
+
+<div class="container-fluid px-4 py-4">
+  <div class="d-flex align-items-center mb-4">
+    <div>
+      <h3 class="fw-bold mb-1">Admin Dashboard</h3>
+      <p class="text-muted mb-0">Welcome back! Here's what's happening today.</p>
+    </div>
+  </div>
+
+  <!-- Stats Cards -->
+  <div class="row g-4 mb-4">
+    <div class="col-xl-4 col-md-6">
+      <div class="stat-card stat-blue">
+        <div class="stat-icon">👥</div>
+        <div class="stat-info">
+          <div class="stat-number">{{ totalUsers }}</div>
+          <div class="stat-label">Total Users</div>
+        </div>
+        <a routerLink="/admin/users" class="stat-link">Manage →</a>
+      </div>
+    </div>
+    <div class="col-xl-4 col-md-6">
+      <div class="stat-card stat-orange">
+        <div class="stat-icon">📝</div>
+        <div class="stat-info">
+          <div class="stat-number">{{ pendingPosts }}</div>
+          <div class="stat-label">Pending Posts</div>
+        </div>
+        <a routerLink="/admin/pending-posts" class="stat-link">Review →</a>
+      </div>
+    </div>
+    <div class="col-xl-4 col-md-6">
+      <div class="stat-card stat-red">
+        <div class="stat-icon">🚨</div>
+        <div class="stat-info">
+          <div class="stat-number">{{ totalReports }}</div>
+          <div class="stat-label">Total Reports</div>
+        </div>
+        <a routerLink="/admin/reports" class="stat-link">View →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Actions -->
+  <div class="row g-4">
+    <div class="col-12">
+      <div class="card p-4">
+        <h5 class="fw-bold mb-4">⚡ Quick Actions</h5>
+        <div class="row g-3">
+          <div class="col-md-4 col-6">
+            <a routerLink="/admin/users" class="quick-action-card">
+              <div class="qa-icon" style="background: linear-gradient(135deg, #667eea, #764ba2)">👥</div>
+              <div class="qa-label">Manage Users</div>
+              <div class="qa-sub">View, ban, delete users</div>
+            </a>
+          </div>
+          <div class="col-md-4 col-6">
+            <a routerLink="/admin/pending-posts" class="quick-action-card">
+              <div class="qa-icon" style="background: linear-gradient(135deg, #f6d365, #fda085)">📝</div>
+              <div class="qa-label">Pending Posts</div>
+              <div class="qa-sub">Approve or reject posts</div>
+            </a>
+          </div>
+          <div class="col-md-4 col-6">
+            <a routerLink="/admin/all-posts" class="quick-action-card">
+              <div class="qa-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">📋</div>
+              <div class="qa-label">All Posts</div>
+              <div class="qa-sub">Browse all content</div>
+            </a>
+          </div>
+          <div class="col-md-4 col-6">
+            <a routerLink="/admin/reports" class="quick-action-card">
+              <div class="qa-icon" style="background: linear-gradient(135deg, #f093fb, #f5576c)">🚨</div>
+              <div class="qa-label">Reports</div>
+              <div class="qa-sub">Handle user reports</div>
+            </a>
+          </div>
+          <div class="col-md-4 col-6">
+            <a routerLink="/admin/groups" class="quick-action-card">
+              <div class="qa-icon" style="background: linear-gradient(135deg, #11998e, #38ef7d)">👨‍👩‍👧</div>
+              <div class="qa-label">Groups</div>
+              <div class="qa-sub">Manage user groups</div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,54 @@
+<app-navbar />
+
+<div class="container mt-4">
+  <h4 class="fw-bold mb-4">User Reports</h4>
+
+  <div *ngIf="successMessage" class="alert alert-success">{{ successMessage }}</div>
+
+  <div *ngIf="reports.length === 0" class="text-center text-muted py-4">
+    No reports found.
+  </div>
+
+  <div class="table-responsive" *ngIf="reports.length > 0">
+    <table class="table table-hover align-middle">
+      <thead class="table-light">
+        <tr>
+          <th>#</th>
+          <th>Reported User</th>
+          <th>Reported By</th>
+          <th>Reason</th>
+          <th>Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let report of reports">
+          <td>{{ report.reportId }}</td>
+          <td class="fw-bold">{{ report.reportedUsername }}</td>
+          <td>{{ report.reportingUsername }}</td>
+          <td>{{ report.reason }}</td>
+          <td>{{ report.timeStamp | date:'mediumDate' }}</td>
+          <td>
+            <span class="badge"
+              [ngClass]="{
+                'bg-warning text-dark': report.status === 'Pending',
+                'bg-success': report.status === 'Resolved',
+                'bg-secondary': report.status === 'Dismissed'
+              }">{{ report.status }}</span>
+          </td>
+          <td>
+            <div class="d-flex gap-1">
+              <button *ngIf="report.status === 'Pending'" class="btn btn-sm btn-success"
+                (click)="resolveReport(report.reportId, false)">Resolve</button>
+              <button *ngIf="report.status === 'Pending'" class="btn btn-sm btn-danger"
+                (click)="resolveReport(report.reportId, true)">Ban User</button>
+              <button class="btn btn-sm btn-outline-danger"
+                (click)="deleteReport(report.reportId)">Delete</button>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

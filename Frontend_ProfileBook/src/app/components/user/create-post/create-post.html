@@ -1,0 +1,54 @@
+<app-navbar />
+
+<div class="create-post-wrapper">
+  <div class="create-post-container">
+
+    <div class="page-header">
+      <h4>✍️ Create a Post</h4>
+      <p>Share something with the community. Your post will be reviewed by admin before publishing.</p>
+    </div>
+
+    <div class="create-post-card">
+      <div *ngIf="errorMessage" class="alert alert-danger">⚠️ {{ errorMessage }}</div>
+      <div *ngIf="successMessage" class="alert alert-success">✅ {{ successMessage }}</div>
+
+      <div class="form-group mb-4">
+        <label class="form-label fw-semibold">What's on your mind?</label>
+        <textarea class="form-control post-textarea" rows="5"
+          [(ngModel)]="content"
+          placeholder="Write something interesting... Share your thoughts, ideas, or experiences!">
+        </textarea>
+      </div>
+
+      <div class="upload-section mb-4">
+        <label class="form-label fw-semibold">Add an Image (optional)</label>
+        <div class="upload-area" (click)="fileInput.click()">
+          <div *ngIf="!previewUrl" class="upload-placeholder">
+            <div class="upload-icon">🖼️</div>
+            <p>Click to upload an image</p>
+            <span>PNG, JPG, GIF up to 10MB</span>
+          </div>
+          <img *ngIf="previewUrl" [src]="previewUrl" class="preview-image" />
+        </div>
+        <input #fileInput type="file" accept="image/*"
+          (change)="onFileSelected($event)" style="display:none" />
+        <button *ngIf="previewUrl" class="btn btn-sm btn-outline-danger mt-2"
+          (click)="previewUrl = null; selectedFile = null">
+          ✕ Remove image
+        </button>
+      </div>
+
+      <div class="d-flex gap-3">
+        <button class="btn btn-primary flex-grow-1 submit-btn"
+          (click)="onSubmit()" [disabled]="loading">
+          {{ loading ? '⏳ Submitting...' : '🚀 Submit for Approval' }}
+        </button>
+        <a routerLink="/feed" class="btn btn-outline-secondary px-4">Cancel</a>
+      </div>
+
+      <div class="post-info mt-3">
+        <span>ℹ️ Your post will be visible after admin approval</span>
+      </div>
+    </div>
+  </div>
+</div>

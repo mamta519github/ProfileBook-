@@ -1,0 +1,437 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\models\\like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:models\\like.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\migrations\\20260313052350_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:migrations\\20260313052350_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\controllers\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:controllers\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\migrations\\20260321035752_addemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:migrations\\20260321035752_addemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\migrations\\20260321082100_addisbannedcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:migrations\\20260321082100_addisbannedcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|c:\\users\\kiit\\documents\\capstone\\backend_profilebook\\migrations\\20260321063834_addlikescommentsnotifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A00F5931-B5CA-0F72-EA6F-758B099EA5C8}|ProfileBookAPI.csproj|solutionrelative:migrations\\20260321063834_addlikescommentsnotifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "Models\\Notification.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Notification.cs",
+              "RelativeToolTip": "Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T06:43:28.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "Models\\Post.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Post.cs",
+              "RelativeToolTip": "Models\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:56:41.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Report.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Report.cs",
+              "RelativeDocumentMoniker": "Models\\Report.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Report.cs",
+              "RelativeToolTip": "Models\\Report.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:56:59.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:23:30.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T14:39:52.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-17T11:34:22.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAqwLEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T03:46:44.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "Models\\Message.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Message.cs",
+              "RelativeToolTip": "Models\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:56:20.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\LoginModel.cs",
+              "RelativeToolTip": "Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T03:55:55.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Like.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Like.cs",
+              "RelativeDocumentMoniker": "Models\\Like.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Like.cs",
+              "RelativeToolTip": "Models\\Like.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T06:42:42.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "Models\\Group.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Group.cs",
+              "RelativeToolTip": "Models\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:55:57.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:57:43.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Models\\Comment.cs",
+              "RelativeToolTip": "Models\\Comment.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T06:43:05.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260313052350_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Migrations\\20260313052350_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260313052350_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Migrations\\20260313052350_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260313052350_InitialCreate.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T05:23:51.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:04:15.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "Controllers\\ReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T04:21:45.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\PostController.cs",
+              "RelativeToolTip": "Controllers\\PostController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T04:21:42.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NotificationController.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "Controllers\\NotificationController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwFoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T06:42:08.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MessageController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\MessageController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MessageController.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\MessageController.cs",
+              "RelativeToolTip": "Controllers\\MessageController.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAkwHYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T15:53:39.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:02:20.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GroupController.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\GroupController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GroupController.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Controllers\\GroupController.cs",
+              "RelativeToolTip": "Controllers\\GroupController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T06:41:30.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwBwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-23T06:07:00.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260321082100_AddIsBannedColumn.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Migrations\\20260321082100_AddIsBannedColumn.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260321082100_AddIsBannedColumn.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Migrations\\20260321082100_AddIsBannedColumn.cs",
+              "RelativeToolTip": "Migrations\\20260321082100_AddIsBannedColumn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T08:21:01.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260321063834_AddLikesCommentsNotifications.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Migrations\\20260321063834_AddLikesCommentsNotifications.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260321063834_AddLikesCommentsNotifications.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Migrations\\20260321063834_AddLikesCommentsNotifications.cs",
+              "RelativeToolTip": "Migrations\\20260321063834_AddLikesCommentsNotifications.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T06:38:34.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260321035752_AddEmail.cs",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Migrations\\20260321035752_AddEmail.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260321035752_AddEmail.cs",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Migrations\\20260321035752_AddEmail.cs",
+              "RelativeToolTip": "Migrations\\20260321035752_AddEmail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T03:57:53.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\KIIT\\Documents\\CAPSTONE\\Backend_ProfileBook\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T06:02:12.017Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
